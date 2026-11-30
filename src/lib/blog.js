@@ -6227,6 +6227,70 @@ A well-stocked window perch isn't just entertainment—it's a window into your c
 
 *Ready to upgrade your cat's view? Shop durable, comfortable window perches at PawHaven, along with enrichment accessories to complete the setup.*
     `,
+  },
+  {
+    slug: 'senior-cat-care-10-changes-at-age-10',
+    title: "Senior Cat Care: 10 Essential Changes When Your Cat Turns 10",
+    excerpt: "Cats aged 10+ need different care than younger adults. Discover vet-backed adjustments to diet, comfort, and health monitoring that keep your senior cat thriving through their golden years.",
+    category: 'Cats',
+    tag: 'Health',
+    date: '2026-11-30',
+    readTime: '7 min read',
+    img: 'https://images.unsplash.com/photo-1518791841217-8f162f1912da?w=800&q=85&auto=format&fit=crop',
+    content: `
+## Welcoming Your Senior Cat Into Their Golden Years
+
+Turning 10 marks a significant milestone for cats. At this age, they're entering their senior years — roughly equivalent to humans in their late 50s. While cats can live well into their teens and beyond, this decade-mark is the perfect time to reassess their care routine and make thoughtful adjustments that support their changing needs.
+
+## 1. Switch to Senior-Specific Nutrition
+
+**Metabolism slows with age**, and senior cats require fewer calories but higher-quality protein to maintain muscle mass. Discuss switching to a senior formula with your vet — these typically contain joint-supporting glucosamine and easier-to-digest ingredients. Smaller, more frequent meals can also help with digestion.
+
+## 2. Introduce Slower Feeding Methods
+
+Senior cats sometimes eat too quickly or have difficulty with traditional bowls. A **slow feeder bowl or lick mat** encourages natural eating rhythms and aids digestion. These tools are especially helpful if your cat experiences regurgitation or bloating — common issues in older felines.
+
+## 3. Increase Veterinary Visits
+
+Move from annual check-ups to **twice-yearly visits**. Senior cats are prone to thyroid disease, kidney issues, diabetes, and arthritis. Catching these early makes a tremendous difference in quality of life and treatment options.
+
+## 4. Upgrade to Orthopedic Bedding
+
+Arthritic joints become uncomfortable on hard surfaces. Invest in a **supportive orthopedic cat bed** that cushions pressure points and maintains warmth — both critical for senior comfort. Place it in a quiet, easily accessible location away from household traffic.
+
+## 5. Ensure Litter Box Accessibility
+
+Arthritis and reduced mobility mean your senior cat may struggle with high-sided boxes or boxes requiring a jump. Consider:
+- Boxes with lower entry points
+- Additional boxes on each floor of your home
+- Placing boxes closer to sleeping areas
+
+## 6. Monitor Hydration Closely
+
+Senior cats often drink less water and are at higher risk for kidney disease and urinary issues. Encourage drinking by offering **multiple water sources** — some cats prefer running water from fountains. Wet food also increases fluid intake naturally.
+
+## 7. Keep Their Environment Stable and Calm
+
+Older cats find comfort in routine and **predictable, low-stress environments**. Major changes — new pets, house renovations, or frequent moving of furniture — can cause anxiety. Maintain consistent feeding times, play schedules, and sleeping spots.
+
+## 8. Adjust Play and Exercise
+
+Senior cats tire more easily but still need mental and physical stimulation. Replace intense play sessions with **shorter, gentler interactions** using toys suited to reduced mobility. Interactive play also strengthens your bond and monitors their physical capability.
+
+## 9. Address Pain and Mobility Issues
+
+If your cat moves stiffly, limps, or seems reluctant to jump, discuss **pain management and mobility support** with your vet. Options range from anti-inflammatory medications to joint supplements. Never assume stiffness is simply "old age" — it's treatable.
+
+## 10. Plan for Comfort Care and Quality of Life
+
+Having honest conversations with your vet about your cat's long-term health helps you plan thoughtfully. Discuss what good quality of life looks like for your senior cat and establish clear comfort-focused goals, including when and how to approach end-of-life care if needed.
+
+## Small Changes, Big Impact
+
+Senior cats thrive when their environment and care adapt to their changing bodies. These 10 adjustments aren't just about adding years — they're about enhancing comfort, dignity, and wellbeing during this precious stage. Many senior cats go on to enjoy several more healthy, happy years when their needs are properly supported.
+
+Start with your vet to prioritize changes based on your individual cat's health status. Every adjustment you make demonstrates how deeply you care about their comfort and happiness.
+    `,
   }
 ]
 
@@ -6336,6 +6400,7 @@ const POST_RELEVANCE = {
   'how-to-litter-train-kitten-7-days': ["Health","Cats","Grooming"],
   'kitten-vaccinations-schedule-costs-protection': ["Health","Cats","Grooming"],
   'cat-window-perches-bird-watching-station': ["Enrichment","Cats","Toys","Play","Anxiety Relief"],
+  'senior-cat-care-10-changes-at-age-10': ["Health","Cats","Grooming"],
 };
 
 export function getRelatedPosts(product, limit = 3) {
