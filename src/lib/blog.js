@@ -6291,6 +6291,115 @@ Senior cats thrive when their environment and care adapt to their changing bodie
 
 Start with your vet to prioritize changes based on your individual cat's health status. Every adjustment you make demonstrates how deeply you care about their comfort and happiness.
     `,
+  },
+  {
+    slug: 'arthritis-in-cats-signs-and-home-care',
+    title: "Arthritis in Cats: Signs to Watch For and How to Help at Home",
+    excerpt: "Feline arthritis is common but often missed. Learn the early warning signs, understand why cats hide pain so well, and discover practical home adjustments that genuinely improve mobility and comfort.",
+    category: 'Cats',
+    tag: 'Health',
+    date: '2026-12-07',
+    readTime: '7 min read',
+    img: 'https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&q=85&auto=format&fit=crop',
+    content: `
+## Understanding Feline Arthritis
+
+Arthritis in cats is far more common than many owners realise. Studies suggest that **50-90% of senior cats** (over 10 years old) show some degree of joint degeneration on X-rays, yet most aren't formally diagnosed. The challenge? Cats are masters at masking pain. Unlike dogs who limp noticeably, cats tend to simply alter their behaviour—moving less, jumping less, changing their routines in subtle ways we often miss.
+
+Osteoarthritis (OA) develops when protective cartilage in joints breaks down over time. It's progressive and irreversible, but early detection and home management can slow progression and maintain quality of life significantly.
+
+## Key Signs Your Cat May Have Arthritis
+
+Watch for these telltale changes:
+
+**Movement and Mobility Changes**
+- Stiffness after rest, especially noticeable in the morning
+- Reluctance to jump onto furniture or into the litter box
+- Favouring one limb or walking with an altered gait
+- Difficulty climbing stairs or grooming the rear half of their body
+
+**Behavioural Shifts**
+- Increased sleeping or resting (cats already sleep 12-16 hours, but arthritic cats often withdraw further)
+- Decreased interest in play or exploration
+- Spending more time on ground-level spots rather than perches
+- Irritability or hissing when touched in affected areas
+
+**Litter Box and Routine Changes**
+- Accidents outside the box (pain when climbing in/out)
+- Eliminating in lower, easier-access areas
+- Spending longer periods in the box
+
+**Physical Signs**
+- Visible swelling around joints
+- Muscle atrophy, especially in the hind legs
+- Weight gain (due to reduced activity)
+- Decreased appetite
+
+If you notice any of these signs, consult your vet. Early diagnosis through X-rays allows for the best long-term management plan.
+
+## Home Modifications That Make a Real Difference
+
+### Adjust Litter Box Accessibility
+One of the biggest pain points for arthritic cats is the litter box. Consider:
+- Switching to a **low-sided litter box** (or even a storage container with a hole cut into it)
+- Placing multiple boxes throughout your home to reduce distance and jumping
+- Raising food and water bowls to shoulder height to reduce neck and spine strain
+
+### Create Ground-Level Resting Spots
+Provide comfortable, orthopedic resting areas at floor level. A **supportive cat bed with memory foam** (like those available at PawHaven) distributes weight evenly and reduces pressure on sore joints. Place these in warm, quiet areas where your cat naturally gravitates.
+
+### Reduce Jumping Requirements
+- Use ramps or steps to access favourite perches
+- Lower windowsill perches
+- Keep essential resources (food, water, beds) on the ground floor
+- Use pet stairs to access your bed if that's where your cat likes to sleep
+
+### Maintain Gentle Exercise
+While rest is important, **controlled, low-impact movement** helps maintain muscle mass and joint flexibility. Encourage gentle play with interactive toys, but let your cat set the pace. Short, frequent play sessions work better than intense bursts.
+
+### Environmental Warmth
+Warmth reduces stiffness and discomfort. Consider:
+- Heated beds or wheat bags placed near resting areas
+- Keeping your home at a comfortable temperature
+- Access to sunny windowsill spots
+
+## Nutrition and Supplementation
+
+Discuss these options with your vet:
+
+- **Omega-3 fatty acids** reduce inflammation naturally
+- **Glucosamine and chondroitin** may support cartilage health (evidence is mixed, but many cats respond well)
+- **Weight management** is crucial—excess weight accelerates joint deterioration
+- **High-quality protein** supports muscle maintenance
+
+## Pain Management
+
+Your vet may recommend:
+- NSAIDs (non-steroidal anti-inflammatory drugs) designed for cats
+- Prescription pain relief
+- Acupuncture or laser therapy (evidence-supported, increasingly available)
+- Injectable joint medications
+
+## Daily Comfort Strategies
+
+- **Grooming support**: Cats struggle to groom themselves; gentle brushing reduces matting and maintains their dignity
+- **Litter substrate**: Try softer, non-clumping options like pellets or paper-based litters—easier on sore paws
+- **Handling**: Support the full body when lifting; avoid gripping the abdomen or affected limbs
+- **Enrichment**: Mental stimulation matters more as physical activity decreases—puzzle feeders or slow feeders (available at PawHaven) provide engagement during mealtimes
+
+## When to Seek Veterinary Help
+
+Contact your vet if your cat shows:
+- Sudden lameness or inability to bear weight
+- Extreme pain or aggression when touched
+- Inability to access the litter box or use it normally
+- Loss of appetite or vomiting
+- Changes in bathroom habits
+
+## Final Thoughts
+
+Arthritis isn't a death sentence for cats—it's a manageable chronic condition. Many owners are surprised how much their cat's quality of life improves with thoughtful home adjustments and appropriate pain management. The key is **early recognition and consistent care**. Your cat can't tell you they're hurting, so watch for subtle changes and work closely with your vet to keep your feline friend comfortable for years to come.
+    `,
   }
 ]
 
@@ -6401,6 +6510,7 @@ const POST_RELEVANCE = {
   'kitten-vaccinations-schedule-costs-protection': ["Health","Cats","Grooming"],
   'cat-window-perches-bird-watching-station': ["Enrichment","Cats","Toys","Play","Anxiety Relief"],
   'senior-cat-care-10-changes-at-age-10': ["Health","Cats","Grooming"],
+  'arthritis-in-cats-signs-and-home-care': ["Health","Cats","Grooming"],
 };
 
 export function getRelatedPosts(product, limit = 3) {
