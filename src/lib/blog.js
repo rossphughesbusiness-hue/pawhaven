@@ -6400,6 +6400,74 @@ Contact your vet if your cat shows:
 
 Arthritis isn't a death sentence for cats—it's a manageable chronic condition. Many owners are surprised how much their cat's quality of life improves with thoughtful home adjustments and appropriate pain management. The key is **early recognition and consistent care**. Your cat can't tell you they're hurting, so watch for subtle changes and work closely with your vet to keep your feline friend comfortable for years to come.
     `,
+  },
+  {
+    slug: 'how-to-travel-with-pets-2026-complete-guide',
+    title: "How to Travel With Pets in 2026: The Complete Guide",
+    excerpt: "Travelling with your furry friend doesn't have to be stressful. This guide covers everything from pre-trip planning to managing anxiety, so your pet arrives calm, safe, and happy.",
+    category: 'Dogs',
+    tag: 'Travel',
+    date: '2026-12-14',
+    readTime: '7 min read',
+    img: 'https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=800&q=85&auto=format&fit=crop',
+    content: `
+## Planning Ahead: The Foundation of Stress-Free Travel
+
+Travelling with pets requires more than grabbing a carrier and hitting the road. Start planning **at least 4-6 weeks before your trip**. Book pet-friendly accommodation early—many hotels now cater specifically to pets with dedicated rooms and amenities. Check airline policies if flying; requirements change regularly, and some breeds face restrictions.
+
+Visit your vet for a health check and obtain travel documentation. If crossing borders, your pet will need current vaccinations, microchip records, and sometimes an official health certificate. Keep copies of medical records, medication prescriptions, and your vet's contact information accessible throughout your journey.
+
+## Choosing Your Travel Method
+
+**By Car:** The most flexible option for most pet owners. Secure your dog with a **crash-tested harness** rather than loose roaming—it's safer for everyone. Make stops every 2-3 hours so your pet can stretch, toilet, and drink water.
+
+**By Air:** Book direct flights when possible to minimise stress. Acclimate your pet to their carrier weeks beforehand using positive reinforcement. Never sedate without veterinary guidance, as it can cause respiratory complications at altitude.
+
+**By Train or Coach:** Fewer options exist, but some services allow small pets in carriers. Always confirm in advance and research specific policies.
+
+## Managing Anxiety and Stress
+
+Many pets struggle with travel-related anxiety. Start with short trips to build confidence. Create a calming travel space using familiar bedding and scents from home. Consider **natural calming aids**—pheromone sprays, supplements like L-theanine, or anxiety wraps—but consult your vet first.
+
+Bring comfort items: a favourite toy, blanket, or **slow feeder** to maintain routine during meals. Familiar objects reduce stress significantly. If your pet has severe anxiety, discuss anti-anxiety medication with your veterinarian—sometimes it's genuinely necessary for their wellbeing.
+
+## Essential Packing Checklist
+
+Don't forget these non-negotiables:
+
+- **Food and water**: Pack enough of their regular diet (sudden changes cause digestive upset)
+- **Portable water bowl**: Collapsible bowls save space
+- **Medications and supplements**: In original labelled containers
+- **Collar, lead, and ID tags**: Include your mobile number and destination address
+- **Microchip info**: Ensure your contact details are current with the registry
+- **Waste bags and portable waste caddy**
+- **First aid kit**: Tweezers, bandages, antiseptic, and any breed-specific items
+- **Vaccination records and vet details**
+- **Recent photos**: Helpful if your pet goes missing
+- **Toys and mental enrichment**: A **durable chew toy** or **lick mat** keeps boredom at bay during downtime
+
+## Managing Feeding and Hydration on the Road
+
+Stick to your pet's normal feeding schedule as closely as possible. Sudden diet changes or irregular meal times trigger anxiety and digestive issues. If introducing new food (unavoidable in some situations), do so gradually over 7-10 days.
+
+Hydration is critical, especially during car travel. Offer water regularly but avoid large amounts immediately before long drives to prevent accidents. Bring bottled water from home if your pet has a sensitive stomach—unfamiliar water can cause problems.
+
+## At Your Destination
+
+Arrive early enough to let your pet settle before dark. Explore your accommodation calmly. Set up their sleeping area with familiar items immediately. Establish a routine: regular walks, feeding times, and play sessions reduce stress and prevent destructive behaviour.
+
+Keep your pet on a lead in unfamiliar areas, even if they're usually well-behaved at home. New environments are disorienting, and escape risks increase. Research local vets, parks, and pet-friendly attractions in advance.
+
+## Safety and Emergency Preparedness
+
+Always ensure your pet wears updated ID tags and their microchip details are current. Leave your temporary address and phone number with your regular vet. Research emergency vet clinics at your destination and save their contact details.
+
+Never leave your pet unattended in a vehicle—temperatures escalate dangerously within minutes, even with windows cracked. If you need to leave them briefly, use pet-sitting services or hotel pet-sitting facilities.
+
+## Final Thoughts
+
+Travelling with your pet is entirely achievable with proper preparation. The key is **patience, planning, and prioritising their comfort**. When your pet feels safe and their routine remains consistent, they'll travel confidently—and you'll actually enjoy the journey together. Start small if this is your first trip, and remember: each journey teaches you what works best for your unique companion.
+    `,
   }
 ]
 
@@ -6511,6 +6579,7 @@ const POST_RELEVANCE = {
   'cat-window-perches-bird-watching-station': ["Enrichment","Cats","Toys","Play","Anxiety Relief"],
   'senior-cat-care-10-changes-at-age-10': ["Health","Cats","Grooming"],
   'arthritis-in-cats-signs-and-home-care': ["Health","Cats","Grooming"],
+  'how-to-travel-with-pets-2026-complete-guide': ["Travel","Dogs","Safety","Outdoor"],
 };
 
 export function getRelatedPosts(product, limit = 3) {
